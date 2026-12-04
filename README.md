@@ -33,7 +33,7 @@ A deterministic nonogram solver for the make.fun bounty
 | --- | --- |
 | Score | 500,000 / 1,000,000 (5 of 10 instances solved) |
 | Baseline (line-guess 1.0.0) | 200,000 (2 of 10) |
-| Total run time | ~33 s (limit 60 s) |
+| Total run time | ~22–28 s (limit 60 s) |
 
 ## License
 

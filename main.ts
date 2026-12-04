@@ -377,7 +377,7 @@ function solveInstance(p: Puzzle): Int8Array {
   const cells = p.w * p.h;
   // Anggaran simpul pencarian diskalakan dengan ukuran (bukan jam): puzzle
   // besar mendapat anggaran lebih besar, tapi total tetap terkendali.
-  const budget = cells <= 900 ? 20000 : cells <= 2500 ? 3000 : 800;
+  const budget = cells <= 900 ? 20000 : cells <= 2500 ? 2500 : 500;
   const grid = new Int8Array(cells).fill(UNKNOWN);
   const st: SearchState = { budget, spent: 0 };
   const solved = search(p, grid, st);
